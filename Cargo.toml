@@ -1,0 +1,7 @@
+[package]
+name = "dupes"
+version = "0.1.0"
+edition = "2021"
+description = "Find groups of files with identical contents"
+
+[dependencies]
