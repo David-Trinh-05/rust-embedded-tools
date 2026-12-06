@@ -1,0 +1,5 @@
+INFO service started
+ERROR connection timeout
+WARN retrying request
+INFO previous ERROR was cleared
+ERROR sensor disconnected
