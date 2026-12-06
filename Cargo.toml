@@ -1,0 +1,10 @@
+[workspace]
+members = [
+    "crates/button-debounce",
+    "crates/dupes",
+    "crates/http-pulse",
+    "crates/log-sift",
+    "crates/sensor-stats",
+    "crates/telemetry-replay",
+]
+resolver = "2"
